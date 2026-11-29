@@ -1,0 +1,8 @@
+# Track only the G5 deliverables folder. Docs, build scripts and sources stay on disk, untracked.
+/*
+!/.gitignore
+!/G5 - Repository/
+
+# Drive sync files and Word lock files, at any depth
+desktop.ini
+~$*
